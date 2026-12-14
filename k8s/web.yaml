@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: web
-          image: mdonaire/web:1.0.6
+          image: mdonaire/web:1.0.7
           ports:
             - containerPort: 80
 ---
