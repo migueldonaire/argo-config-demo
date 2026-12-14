@@ -6,7 +6,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com/TU_USUARIO/TU_REPO.git
+    repoURL: https://github.com/migueldonaire/web-minimalista-ci-cd.git
     targetRevision: main
     path: k8s
   destination:
