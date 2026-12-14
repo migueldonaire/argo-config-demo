@@ -6,7 +6,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com/migueldonaire/web-minimalista-ci-cd.git
+    repoURL: https://github.com/migueldonaire/argo-config-demo.git
     targetRevision: main
     path: k8s
   destination:
